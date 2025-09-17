@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prueba Mini Detalle 🥺✨</title>
+<style>
+  body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(120deg, #ffe3e3, #fff8f0);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+    color: #333;
+  }
+  h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+  }
+  p {
+    font-size: 1.1em;
+    max-width: 300px;
+    margin-bottom: 20px;
+  }
+  button {
+    background-color: #ff8ca1;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  button:hover {
+    background-color: #ff6b81;
+  }
+  .heart {
+    position: absolute;
+    animation: float 3s infinite;
+    font-size: 1.5em;
+  }
+  @keyframes float {
+    0% {transform: translateY(0);}
+    50% {transform: translateY(-20px);}
+    100% {transform: translateY(0);}
+  }
+</style>
+</head>
+<body>
+
+<h1>Hola Miniña 🥺✨</h1>
+<p>Solo quería enviarte un pequeño detalle para recordarte lo especial que eres ❤️.<br>
+Toca el botón y recibe una sorpresa 💛</p>
+
+<button onclick="mostrarSorpresa()">Toca aquí 🥰</button>
+
+<script>
+function mostrarSorpresa() {
+  alert("Eres increíble y me haces muy feliz 🌟✨");
+}
+
+// Corazones flotantes
+for(let i=0;i<15;i++){
+  let heart = document.createElement('div');
+  heart.innerHTML = '❤️';
+  heart.className = 'heart';
+  heart.style.left = Math.random()*100 + 'vw';
+  heart.style.animationDuration = (2+Math.random()*3) + 's';
+  heart.style.fontSize = (15+Math.random()*20) + 'px';
+  document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
